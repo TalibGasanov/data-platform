@@ -85,3 +85,8 @@ Verifies Kafka, Spark Master/worker, Kafka UI, and a Spark Connect query with a 
 ```bash
 ./scripts/smoke_test.sh
 ```
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for reporting issues, setting up the
+project, testing changes, and submitting pull requests.
